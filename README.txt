@@ -1,4 +1,5 @@
 Code repository for "Rethinking Semantic Priors for Point-Supervised Nuclei Segmentation"
+https://doi.org/10.5281/zenodo.24686140
 
 Repository contains all code required to replicate the experiments outlined in the paper and is organised as:
 
